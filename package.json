@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ts-visual-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:visual": "npx playwright test --grep @visual",
+    "test:api": "npx playwright test --grep @api",
+    "show-report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^20.19.25",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.9.3"
+  }
+}
