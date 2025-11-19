@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f1bc4a66-a5b3-42c9-b768-07d01e3b9b90" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/playwright-report/data/437a927bc93162190fb136ab5e0fb7c22bf7120b.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwright-report/data/a63b3b1695ff4e492df424481c690efb46d04b39.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwright-report/data/b843ffd9428bd1d2578858096da2f7f78c1293c3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/playwright-report/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/playwright-report/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test-results/create-repo-visual-GitHub--36653-ual-verification-visual-api-chromium/github-login-page-actual.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test-results/create-repo-visual-GitHub--36653-ual-verification-visual-api-firefox/github-login-page-actual.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test-results/create-repo-visual-GitHub--67dbf-ses-for-offline-testing-api-chromium/test-failed-1.png" beforeDir="false" afterPath="$PROJECT_DIR$/test-results/create-repo-visual-GitHub--67dbf-ses-for-offline-testing-api-chromium/test-failed-1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/utils/test-data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/tests/utils/test-data.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="35hz9ixBPqgvV4LqXced5upA0AF" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Playwright.GitHub Repository Creation with Visual Tests.should validate repository creation form @visual.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Alex/untitled/src/main.ts",
+    "settings.editor.selected.configurable": "settings.qodana",
+    "ts.external.directory.path": "C:\\Users\\Alex\\untitled\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="QodanaCIConfigService">
+    <option name="path" value="$PROJECT_DIR$/.github/workflows/qodana_code_quality.yml" />
+  </component>
+  <component name="QodanaHighlightedReportService">
+    <option name="localRunNotPublishedPersistedInfo">
+      <LocalReportPersistedInfo>
+        <option name="path" value="C:\Users\Alex\AppData\Local\Temp\qodana_output\qodana.sarif.json" />
+        <option name="reportGuid" value="ee4c0bda-15d0-4022-87e9-a61389349233" />
+        <option name="reportName" value="untitled/qodana/2025-11-19" />
+      </LocalReportPersistedInfo>
+    </option>
+  </component>
+  <component name="QodanaIsSelectedPersistenceService">
+    <option name="selectedOrLoading" value="true" />
+  </component>
+  <component name="QodanaReportsService">
+    <option name="descriptions">
+      <ReportDescription localRun="true" path="C:\Users\Alex\AppData\Local\Temp\qodana_output\qodana.sarif.json" reportGuid="ee4c0bda-15d0-4022-87e9-a61389349233" reportId="untitled/qodana/2025-11-19" />
+    </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Alex\untitled\tests\api-mocks" />
+      <recent name="C:\Users\Alex\untitled\tests\pages" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="GitHub Repository Creation with Visual Tests.should validate repository creation form @visual" type="JavaScriptTestRunnerPlaywright" temporary="true" nameIsGenerated="true">
+      <node-interpreter value="project" />
+      <playwright-package value="$PROJECT_DIR$/node_modules/@playwright/test" />
+      <working-dir value="$PROJECT_DIR$" />
+      <envs />
+      <scope-kind value="TEST" />
+      <test-file value="$PROJECT_DIR$/tests/tests/create-repo-visual.spec.ts" />
+      <test-names>
+        <test-name value="GitHub Repository Creation with Visual Tests" />
+        <test-name value="should validate repository creation form @visual" />
+      </test-names>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Playwright.GitHub Repository Creation with Visual Tests.should validate repository creation form @visual" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-WS-252.27397.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f1bc4a66-a5b3-42c9-b768-07d01e3b9b90" name="Changes" comment="" />
+      <created>1763576941812</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763576941812</updated>
+      <workItem from="1763576942894" duration="3647000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

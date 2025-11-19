@@ -6,7 +6,7 @@ export const TestData = {
     users: {
         valid: {
             username: process.env.GITHUB_USERNAME || 'test_user',
-            password: process.env.GITHUB_PASSWORD || 'test_password_123'
+            password: process.env.GITHUB_PASSWORD || 'test_password123'
         }
     },
     repositories: {
